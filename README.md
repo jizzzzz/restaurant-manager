@@ -125,9 +125,8 @@ QT_QPA_PLATFORM=offscreen .venv/bin/pytest -q      # 43 tests, including the UI 
   `pyinstaller packaging/restaurant-manager.spec`, then `iscc packaging/installer.iss` (Inno Setup).
 - **Linux folder build:** `pyinstaller packaging/restaurant-manager.spec` gives
   `dist/RestaurantManager/RestaurantManager`.
-- **GitHub Actions:** `packaging/ci/build.yml` runs the tests and builds the Windows installer and the
-  Linux build on every `v*` tag, or on demand. To switch it on, copy it to `.github/workflows/build.yml`
-  (pushing workflow files needs a token with the `workflow` scope: `gh auth refresh -s workflow`).
+- **GitHub Actions** (`.github/workflows/build.yml`) runs the tests and builds the Windows installer
+  and the Linux x86_64 build on every `v*` tag, or on demand. Tagged builds are attached to the release.
 
 ## Licence
 
