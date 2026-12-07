@@ -59,10 +59,16 @@ tar xzf RestaurantManager-raspberrypi-arm64.tar.gz
 
 ### Windows
 
-A Windows installer (`RestaurantManager-Setup-x.y.z.exe`) is built by the CI workflow (see
-*Building* below). It needs no administrator rights and adds Start-menu shortcuts, including one with demo data.
-Until it's attached to a release, run it from source: install Python 3.10+, then
-`pip install restaurant-manager@git+https://github.com/jizzzzz/restaurant-manager` and start `restaurant-manager`.
+Download `RestaurantManager-Setup-x.y.z.exe` from the
+[latest release](https://github.com/jizzzzz/restaurant-manager/releases/latest) and run it. It needs no
+administrator rights and adds Start-menu shortcuts, including one with demo data. Windows SmartScreen may
+warn that the publisher is unknown, because the installer isn't code-signed yet: choose *More info*, then
+*Run anyway*.
+
+### Linux (x86_64 PCs)
+
+Download `RestaurantManager-linux-x86_64.tar.gz` from the release, extract it, and run
+`./RestaurantManager/RestaurantManager`.
 
 ### Linux from source (Ubuntu, Debian, Fedora, Raspberry Pi OS…)
 
