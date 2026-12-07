@@ -1,0 +1,19 @@
+name: 🐞 Bug report
+description: Something in Restaurant Manager doesn't work
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: Restaurant Manager version, placeholder: "0.1.0"}
+    validations: {required: true}
+  - type: input
+    id: os
+    attributes: {label: Operating system, placeholder: "Windows 11 / Ubuntu 24.04 / Raspberry Pi OS"}
+    validations: {required: true}
+  - type: input
+    id: printer
+    attributes: {label: Printer (if it's a printing problem), placeholder: "80 mm thermal, USB"}
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: What you did, what you expected, and what happened instead. Please leave out real customer names, phone numbers and GSTINs.}
+    validations: {required: true}
