@@ -1,10 +1,19 @@
-# Restaurant Manager
+<p align="center"><img src="restomgr/assets/icon.png" width="96" alt=""></p>
+
+<h1 align="center">Restaurant Manager</h1>
+
+<p align="center">
+  <a href="https://github.com/jizzzzz/restaurant-manager/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/jizzzzz/restaurant-manager?style=flat-square&color=b5482b"></a>
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-2d2a26?style=flat-square"></a>
+  <img alt="Windows | Linux | Raspberry Pi" src="https://img.shields.io/badge/runs%20on-Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi-555?style=flat-square">
+  <img alt="Python and Qt" src="https://img.shields.io/badge/Python%20%2B%20Qt%206-PySide6-3776AB?style=flat-square&logo=python&logoColor=white">
+</p>
 
 An offline point-of-sale (POS), expenses and profit app for Indian restaurants. It works in rupees
 and handles GST. It runs on one Windows or Linux PC (Raspberry Pi included), and all data stays on
-that PC. It needs no internet, cloud account or subscription.
+that PC. It needs no internet, cloud account or subscription. It is free and open source.
 
-![Orders screen](docs/screenshots/pos.png)
+![Taking an order, splitting the payment, then the bills, day closing and reports](docs/demo.gif)
 
 ## What it does
 
@@ -38,12 +47,24 @@ accountant before filing returns.
 
 ## Install
 
+### Raspberry Pi (64-bit Raspberry Pi OS)
+
+Download `RestaurantManager-raspberrypi-arm64.tar.gz` from the
+[latest release](https://github.com/jizzzzz/restaurant-manager/releases/latest), then run:
+
+```sh
+tar xzf RestaurantManager-raspberrypi-arm64.tar.gz
+./RestaurantManager/RestaurantManager --demo      # drop --demo for your real data
+```
+
 ### Windows
 
-Download `RestaurantManager-Setup-x.y.z.exe` from the build (see *Building* below) and run it.
-No administrator rights are needed. It adds Start-menu shortcuts, including one with demo data.
+A Windows installer (`RestaurantManager-Setup-x.y.z.exe`) is built by the CI workflow (see
+*Building* below). It needs no administrator rights and adds Start-menu shortcuts, including one with demo data.
+Until it's attached to a release, run it from source: install Python 3.10+, then
+`pip install restaurant-manager@git+https://github.com/jizzzzz/restaurant-manager` and start `restaurant-manager`.
 
-### Linux (Ubuntu, Debian, Raspberry Pi OS…)
+### Linux from source (Ubuntu, Debian, Fedora, Raspberry Pi OS…)
 
 ```sh
 git clone <this repo> restaurant-manager
@@ -107,3 +128,8 @@ QT_QPA_PLATFORM=offscreen .venv/bin/pytest -q      # 43 tests, including the UI 
 - **GitHub Actions:** `packaging/ci/build.yml` runs the tests and builds the Windows installer and the
   Linux build on every `v*` tag, or on demand. To switch it on, copy it to `.github/workflows/build.yml`
   (pushing workflow files needs a token with the `workflow` scope: `gh auth refresh -s workflow`).
+
+## Licence
+
+[MIT](LICENSE). Bug reports and pull requests are welcome. If it's useful to your restaurant or your
+clients, a ⭐ helps other people find it.
