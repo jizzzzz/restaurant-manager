@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.spec.bak
+# never commit real restaurant data or backups
+*.db
+*.db-wal
+*.db-shm
+*.before-restore
