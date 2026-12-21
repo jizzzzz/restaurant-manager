@@ -17,4 +17,6 @@ QT_QPA_PLATFORM=offscreen .venv/bin/pytest -q
 Please add or update tests for any change to bills, GST or reports, and make sure `pytest` passes.
 Never commit real customer data, GSTINs or database files.
 
+Setup, layout and the project rules are also in [AGENTS.md](AGENTS.md) (for people and AI agents).
+
 By contributing you agree that your work is released under the [MIT licence](LICENSE).
